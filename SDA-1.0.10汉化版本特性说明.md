@@ -12,3 +12,5 @@ Handle cases where manifest.json gets corrupted.
 修复了“设置新帐户”和“设置加密”按钮无法正确调整大小的问题。
 删除了从Android设备导入的功能。 这几乎从未奏效，并且无法安全地植根设备。
 处理manifest.json损坏的情况。
+
+下载地址：https://cdnhdblog.steamrobot.me/SDA-1.0.10-zh.zip
