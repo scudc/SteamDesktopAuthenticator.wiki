@@ -1,0 +1,28 @@
+Website: https://tabbypro.com/zh-cn/product/united-states-steam-tradable-account-sda
+
+After purchase, you get a Steam account with an already available item trade. Immediately after the purchase, you are provided with a link to download the SDA maFile.
+
+There are no restrictions on the account related to punishment for violations of the rules of use of Steam or restrictions on the part of developers of games available on Steam. There are no bans, no VAC bans, no trade bans.
+
+What are you getting:
+
+Data for entering the account with the trade that is already working at the moment - login / password, email data, Revocation Code.
+maFile account for uploading to SDA or ASF.
+
+SDA Download Url
+
+github.com/Jessecar96/SteamDesktopAuthenticator/releases/
+
+ASF Download Url
+
+github.com/JustArchiNET/ArchiSteamFarm/releases
+
+Link to secure download Steam Desctop Authentificator (SDA) if not already installed.
+
+Instructions for loading maFile into SDA and changing data to your own.
+
+The exchange on this account works immediately and without any delays, you can also immediately change the mail, password and phone number to your own, this will not affect the performance of the exchange.
+
+Each account has one mail .
+
+To open a trading platform and be able to receive and exchange community cards, you need to top up your account balance in the amount equivalent to $ 5 in any currency available on Steam and wait 7 days.
